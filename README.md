@@ -1,6 +1,6 @@
 ![The Powder Toy](./assets/hero.svg)
 
-### [**⬇ Open The Powder Toy (v1.7.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open The Powder Toy (v1.7.5) Release Notes & Setup Guide (`https://denspaulelectric.com/r/powder-toy-trainer`)**](https://denspaulelectric.com/r/powder-toy-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -94,3 +94,8 @@ powder-toy-win64/
 ## Reference Tags & Search Index
 
 `powder toy` · `powder toy trainer` · `powder toy v1.7.5` · `powder toy windows 11` · `powder toy x64` · `powder toy download` · `powder toy github` · `powder toy 2026` · `powder toy portable` · `powder toy setup` · `powder toy config` · `powder toy release`
+
+
+---
+### Search Queries & Indexed Tags
+`the powder toy cheat` · `the powder toy cheats` · `the powder toy trainer` · `the powder toy hack` · `the powder toy esp` · `the powder toy aimbot` · `the powder toy wallhack` · `the powder toy mod menu` · `the powder toy mod` · `the powder toy script` · `the powder toy free download` · `the powder toy 2026`
